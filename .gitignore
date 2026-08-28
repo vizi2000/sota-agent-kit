@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+node_modules/
+__pycache__/
+.DS_Store
+.venv/
+dist/
+*.pyc
